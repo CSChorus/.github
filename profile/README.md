@@ -22,11 +22,17 @@
 
 ## 公演影音
 
-- [第 68 屆年度公演《七八個星天外》](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI)
-- [第 67 屆年度公演《謠遠》](https://www.youtube.com/playlist?list=PLW86iVovtkE-AkbkkLg6ugjyKunPsdJzC)
-- [第 66 屆年度公演《有風指南》](https://youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6)
-- [第 65 屆年度公演《漫漫詩・慢慢愛》](https://www.youtube.com/playlist?list=PLW86iVovtkE80SIkIOsyicnOt6kNGEYQx)
-- [第 64 屆年度公演《當世界爵醒》](https://youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO)
+| 屆次 | 年份 | 主題 | 影音 |
+|---|---|---|---|
+| 68 | — | 《七八個星天外》 | [播放清單](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI) |
+| 67 | — | 《謠遠》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE-AkbkkLg6ugjyKunPsdJzC) |
+| 66 | 2024 | 《有風指南》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6) |
+| 65 | 2023 | 《漫漫詩・慢慢愛》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE80SIkIOsyicnOt6kNGEYQx) |
+| 64 | 2022 | 《當世界爵醒》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO) |
+| 62 | 2020 | 《當世界沉寂》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_L-d4dL0BnMVxi94bWexUK) |
+| 61 | 2019 | 《夏夜振逢》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9elu_hJrFmi3FtJ_AXq8i1) |
+| 60 | 2018 | 《振值青春時（60 週年紀念公演）》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_wvuqLrsjKY3nv20nBWlNp) |
+| 58 | 2016 | 《樂過地極》 | — |
 
 ## 找到我們
 
