@@ -47,9 +47,9 @@
 | 63 | 2021 | 《仲夏爵世》（因疫情取消） | — | — | — |
 | 62 | 2020/07/28 | 《當世界沉寂》 | 國家演奏廳 | 高端禾 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_L-d4dL0BnMVxi94bWexUK) |
 | 61 | 2019/07/18 | 《夏夜振逢》 | 國家演奏廳 | 高端禾 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9elu_hJrFmi3FtJ_AXq8i1) |
-| 60 | 2018/07/24 | 《振值青春時》60 週年紀念公演 | 新北市藝文中心演藝廳 | — | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_wvuqLrsjKY3nv20nBWlNp) |
-| 59 | 2017 | 《指南路謠》 | 功學社音樂廳 | — | — |
-| 58 | 2016/07/26 | 《樂過地極》 | 國家演奏廳 | — | — |
+| 60 | 2018/07/24 | 《振值青春時》60 週年紀念公演 | 新北市藝文中心演藝廳 | 高端禾 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_wvuqLrsjKY3nv20nBWlNp) |
+| 59 | 2017 | 《指南路謠》 | 功學社音樂廳 | 高端禾 | — |
+| 58 | 2016/07/26 | 《樂過地極》 | 國家演奏廳 | 高端禾 | — |
 
 <details>
 <summary>第 57 屆以前的公演紀錄</summary>
