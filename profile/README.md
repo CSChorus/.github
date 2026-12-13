@@ -86,7 +86,6 @@
 - Instagram：[@nccu_cschorus](https://www.instagram.com/nccu_cschorus/)
 - Threads：[@nccu_cschorus](https://www.threads.com/@nccu_cschorus)
 - YouTube：[政大振聲合唱團 NCCU Chen Sheng Chorus](https://www.youtube.com/@nccuchenshengchorus2649)（年度公演影片）
-- 更多連結：[linktr.ee/cschorus67](https://linktr.ee/cschorus67)
 
 ---
 
