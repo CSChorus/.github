@@ -66,7 +66,7 @@
 
 ## 補充公演資料
 
-如果你有早年的節目冊、海報或照片，歡迎寄到 [history@cschorus.party](mailto:history@cschorus.party)。我們特別缺第 19 屆以前、第 22–29、31–37、39、41 屆的資料。
+如果你有早年的節目冊、海報或照片，歡迎寄到 [history@cschorus.party](mailto:history@cschorus.party)。
 
 ## 找到我們
 
