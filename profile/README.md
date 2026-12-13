@@ -22,13 +22,13 @@
 
 ## 公演影音
 
-| 屆次 | 年份 | 主題 | 影音 |
+| 屆次 | 時間 | 主題 | 影音 |
 |---|---|---|---|
-| 68 | 2026 | 《七八個星天外》 | [播放清單](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI) |
+| 68 | 2026/06/26 | 《七八個星天外》 | [播放清單](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI) |
 | 67 | 2025 | 《謠遠》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE-AkbkkLg6ugjyKunPsdJzC) |
 | 66 | 2024 | 《有風指南》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6) |
 | 65 | 2023 | 《漫漫詩・慢慢愛》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE80SIkIOsyicnOt6kNGEYQx) |
-| 64 | 2022 | 《當世界爵醒》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO) |
+| 64 | 2022/06/30 | 《當世界爵醒》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO) |
 | 63 | 2021 | 《仲夏爵世》（因疫情取消） | — |
 | 62 | 2020 | 《當世界沉寂》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_L-d4dL0BnMVxi94bWexUK) |
 | 61 | 2019 | 《夏夜振逢》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9elu_hJrFmi3FtJ_AXq8i1) |
@@ -39,7 +39,7 @@
 <details>
 <summary>第 57 屆以前的公演紀錄</summary>
 
-| 屆次 | 年份 | 主題 | 影音 |
+| 屆次 | 時間 | 主題 | 影音 |
 |---|---|---|---|
 | 57 | 2015 | 《振翅》 | — |
 | 56 | 2014 | 《仲夏夜未眠》 | — |
