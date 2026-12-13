@@ -20,6 +20,21 @@
 
 歡迎喜歡唱歌的政大同學加入，不需要合唱經驗，指揮與聲部長會帶大家一起練習。
 
+## 公演海報
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/68.png"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/68.png" width="220" alt="第 68 屆《七八個星天外》海報"></a><br>第 68 屆《七八個星天外》</td>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/67.png"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/67.png" width="220" alt="第 67 屆《謠遠》海報"></a><br>第 67 屆《謠遠》</td>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/66.png"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/66.png" width="220" alt="第 66 屆《有風指南》海報"></a><br>第 66 屆《有風指南》</td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/65.png"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/65.png" width="220" alt="第 65 屆《漫漫詩・慢慢愛》海報"></a><br>第 65 屆《漫漫詩・慢慢愛》</td>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/64.png"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/64.png" width="220" alt="第 64 屆《當世界爵醒》海報"></a><br>第 64 屆《當世界爵醒》</td>
+<td align="center"><a href="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/62.jpg"><img src="https://raw.githubusercontent.com/CSChorus/.github/main/profile/posters/62.jpg" width="220" alt="第 62 屆《當世界沉寂》海報"></a><br>第 62 屆《當世界沉寂》</td>
+</tr>
+</table>
+
 ## 公演影音
 
 | 屆次 | 時間 | 主題 | 地點 | 指揮 | 影音 |
@@ -48,7 +63,7 @@
 | 53 | 2011 | 《TAG 53》 | — | 鄭逸伸 | [影片](https://www.youtube.com/watch?v=WzuDKCKBsjE) |
 | 52 | 2010/07/11 | 《振風・52級》 | 艋舺教會 | 鄭逸伸、李典蓁 | — |
 | 51 | 2009/07/04 | 《聲來愛獻》 | 東吳大學表演藝術中心 | 鄭逸伸、盧啓聰 | — |
-| 50 | 2008 | 《跨・樂》 | — | — | — |
+| 50 | 2008/07/07 | 《跨・樂》 | 台北戲棚 | 鄭逸伸、陳佩玄、黃佳雄 | — |
 | 49 | 2007 | 《Harmony Fiesta! ～璀璨人生嘉年華～》 | — | — | — |
 | 48 | 2006 | 《一夜未央》 | — | — | — |
 | 47 | 2005/06/30 | 《再見愛情》 | 政大藝文中心大禮堂 | — | — |
