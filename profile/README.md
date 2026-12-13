@@ -64,10 +64,6 @@
 
 </details>
 
-## 補充公演資料
-
-如果你有早年的節目冊、海報或照片，歡迎寄到 [history@cschorus.party](mailto:history@cschorus.party)。
-
 ## 找到我們
 
 - Facebook：[政大振聲合唱團](https://www.facebook.com/cschorus/)
