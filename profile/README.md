@@ -22,6 +22,8 @@
 
 ## 公演影音
 
+- [第 68 屆年度公演《七八個星天外》](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI)
+- [第 67 屆年度公演《謠遠》](https://www.youtube.com/playlist?list=PLW86iVovtkE-AkbkkLg6ugjyKunPsdJzC)
 - [第 66 屆年度公演《有風指南》](https://youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6)
 - [第 65 屆年度公演《漫漫詩・慢慢愛》](https://www.youtube.com/playlist?list=PLW86iVovtkE80SIkIOsyicnOt6kNGEYQx)
 - [第 64 屆年度公演《當世界爵醒》](https://youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO)
@@ -30,7 +32,8 @@
 
 - Facebook：[政大振聲合唱團](https://www.facebook.com/cschorus/)
 - Instagram：[@nccu_cschorus](https://www.instagram.com/nccu_cschorus/)
-- YouTube：政大振聲合唱團 NCCU Chen Sheng Chorus（年度公演影片）
+- Threads：[@nccu_cschorus](https://www.threads.com/@nccu_cschorus)
+- YouTube：[政大振聲合唱團 NCCU Chen Sheng Chorus](https://www.youtube.com/@nccuchenshengchorus2649)（年度公演影片）
 - 更多連結：[linktr.ee/cschorus67](https://linktr.ee/cschorus67)
 
 ---
