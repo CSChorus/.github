@@ -33,9 +33,7 @@
 | 62 | 2020 | 《當世界沉寂》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_L-d4dL0BnMVxi94bWexUK) |
 | 61 | 2019 | 《夏夜振逢》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9elu_hJrFmi3FtJ_AXq8i1) |
 | 60 | 2018 | 《振值青春時》60 週年紀念公演 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_wvuqLrsjKY3nv20nBWlNp) |
-| 60 | 2017 | 《吾聲始揚》東吳、政大、師大、陽明四校聯合歲末音樂會 | — |
 | 59 | 2017 | 《指南路謠》 | — |
-| 59 | 2017 | 《振振友聲》交大友聲、政大振聲聯合音樂會 | — |
 | 58 | 2016 | 《樂過地極》 | — |
 
 <details>
