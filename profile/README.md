@@ -26,7 +26,7 @@
 |---|---|---|---|
 | 68 | 2026/06/26 | 《七八個星天外》 | [播放清單](https://www.youtube.com/playlist?list=PLOUuyEzDgBwI) |
 | 67 | 2025 | 《謠遠》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE-AkbkkLg6ugjyKunPsdJzC) |
-| 66 | 2024 | 《有風指南》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6) |
+| 66 | 2024/06/27 | 《有風指南》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE_i5sOm3FtwXW8jc4X_wSy6) |
 | 65 | 2023 | 《漫漫詩・慢慢愛》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE80SIkIOsyicnOt6kNGEYQx) |
 | 64 | 2022/06/30 | 《當世界爵醒》 | [播放清單](https://www.youtube.com/playlist?list=PLW86iVovtkE9lmhjlK4YE6qYum30gJQmO) |
 | 63 | 2021 | 《仲夏爵世》（因疫情取消） | — |
